@@ -7,6 +7,7 @@ Drafts YouTube Shorts titles and descriptions from a CSV of recipes, using the G
 - Checks title length and repeated openings, with retries
 - Handles busy-server errors
 - Skips recipes already written
+- Small web app (Gradio) for making a post from any recipe
 
 ## How to run
 1. Open the notebook in Google Colab.
